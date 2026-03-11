@@ -2,7 +2,7 @@
 
 <img src="https://octodex.github.com/images/Professortocat_v2.png" align="right" height="200px" />
 
-Hey manojkumarkathriki902-blip!
+Hey Manojkumarkathriki902-blip!
 
 Mona here. I'm done preparing your exercise. Hope you enjoy! 💚
 
